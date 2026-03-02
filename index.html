@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Seatwork 2 - Third Quarter</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css"> 
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+</head>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    text-align: center;
+  }
+   #teamImage {
+            width: 200px;
+            margin-top: 10px;
+        }
+  .container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    background-color: lightblue
+  }
+  body {
+    background-color: beige
+    }
+  #home{
+width:  50px;
+height: 50px;
+}
+
+</style>
+<body>
+    <!-- inserts the navigation bar at the top of the webpage with links to the "Team Checker", "Sign In", and "Players" pages. The navigation bar is styled using Bootstrap classes and is fixed to the top of the page. -->
+   <nav class="navbar navbar-expand-md bg-dark navbar-dark fixed-top">
+        <div class="container-fluid">
+         <div class="collapse navbar-collapse">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Team Checker</a></li>
+                    <li class="nav-item"><a class="nav-link" href="passwordchecker.html">Sign In</a></li>
+                    <li class="nav-item"><a class="nav-link" href="players.html">Players</a></li>
+            </div>
+        </div>
+    </nav>
+    <br><br><br>
+<div class="container">
+<h1>Team Checker</h1>
+
+<p><b>Are you done with the online registration?</b></p>
+<input type="radio" name="registered" value="yes"> Yes<br>
+<input type="radio" name="registered" value="no"> No<br><br>
+
+<p><b>Do you have the medical clearance from the clinic?</b></p>
+<input type="radio" name="medical" value="yes"> Yes<br>
+<input type="radio" name="medical" value="no"> No<br><br>
+
+<p><b>Grade:</b></p>
+<select id="grade">
+    <option value="">Select Grade</option>
+    <option value="7">7</option>
+    <option value="8">8</option>
+    <option value="9">9</option>
+    <option value="10">10</option>
+    <option value="11">11</option>
+    <option value="12">12</option>
+</select><br><br>
+
+<p><b>Section:</b></p>
+<select id="section">
+    <option value="none">Select Section</option>
+    <option value="Topaz">Topaz</option>
+    <option value="Ruby">Ruby</option>
+    <option value="Emerald">Emerald</option>
+    <option value="Sapphire">Sapphire</option>
+    <option value="Luna">Luna</option>
+    <option value="Amorsolo">Amorsolo</option>
+    <option value="Tino">Tino </option>
+    <option value="Jose">Jose </option>
+</select><br><br>
+
+<button py-click="checkTeam" class="btn btn-primary">Check Team</button>
+
+<p id="output"></p>
+<!-- used for the image of the team -->
+<img id="teamImage">
+
+
+<script type="py" src="main.py"></script>
+</body>
+</html>                                
